@@ -27,6 +27,7 @@ export default function App() {
         value={age}
         onChangeText={setAge}
         keyboardType="numeric"
+        style={styles.input}
       />
 
       <View style={styles.results}>
@@ -51,6 +52,15 @@ const styles = StyleSheet.create({
     fontSize: 24,
     fontWeight: '600',
     marginBottom: 20,
+  },
+  input: {
+    width: '80%',
+    borderWidth: 1,
+    borderColor: '#ccc',
+    padding: 10,
+    borderRadius: 6,
+    marginBottom: 20,
+    textAlign: 'center',
   },
   results: {
     width: '100%',
